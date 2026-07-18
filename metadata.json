@@ -1,0 +1,6 @@
+{
+  "name": "Vanilla UI Component Playground",
+  "description": "An interactive workspace to design, customize, test, and export accessible, responsive vanilla HTML, CSS, and JS components (Modal, Accordion, and Tabs) with ARIA roles and keyboard support. Exports as a complete ZIP bundle with an instructive README.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
